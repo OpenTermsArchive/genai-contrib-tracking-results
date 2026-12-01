@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-01T19:07:03.658Z",
+    "serviceName": "Mistral Vibe",
+    "sourceDocuments": [
+      {
+        "id": "legal",
+        "fetch": "https://mistral.ai/legal/",
+        "select": [
+          "section"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "dcbb89af366edc883a5cf1a8f85b31639ce7f42c"
+      }
+    ]
+  }
+}
