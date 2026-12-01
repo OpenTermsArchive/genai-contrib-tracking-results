@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-01T19:06:56.738Z",
+    "serviceName": "Mistral Vibe",
+    "sourceDocuments": [
+      {
+        "id": "terms-eu-consumers-terms-of-service",
+        "fetch": "https://legal.mistral.ai/terms/eu-consumers-terms-of-service/",
+        "select": [
+          "header h1",
+          "header p",
+          "[data-terms-content]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "45439919b66b8f563b8203c0634776400de38f2b"
+      }
+    ]
+  }
+}
