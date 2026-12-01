@@ -1,22 +1,23 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-09-29T19:02:50.729Z",
+    "date": "2026-12-01T19:02:27.403Z",
     "serviceName": "Cursor",
     "sourceDocuments": [
       {
         "id": "privacy",
-        "fetch": "https://www.cursor.com/privacy",
+        "fetch": "https://cursor.com/privacy",
         "select": [
-          ".page"
+          "article .grid"
+        ],
+        "remove": [
+          "#contents",
+          ".anchor-link"
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "09085637385f00eeb3b093847f81c5900c0b0004"
+        "snapshotId": "2768cbcd6ed7ee91d843790ee203b7c40a016b97"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".page\"]\" has no match in the web page at 'https://www.cursor.com/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
