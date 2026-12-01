@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-01T19:06:58.149Z",
+    "serviceName": "Mistral Vibe",
+    "sourceDocuments": [
+      {
+        "id": "terms-cookie-policy",
+        "fetch": "https://legal.mistral.ai/terms/cookie-policy/",
+        "select": [
+          "header h1",
+          "header p",
+          "[data-terms-content]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5b0c9aeb8add511bd475c4e5c139ed273926ca19"
+      }
+    ]
+  }
+}
