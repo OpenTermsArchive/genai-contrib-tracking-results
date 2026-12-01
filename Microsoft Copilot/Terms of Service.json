@@ -1,25 +1,17 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-09-29T19:07:35.740Z",
+    "date": "2026-12-01T19:06:45.163Z",
     "serviceName": "Microsoft Copilot",
     "sourceDocuments": [
       {
-        "id": "new-termsofuse",
-        "fetch": "https://www.bing.com/new/termsofuse?setlang=en",
-        "select": [
-          "#page_content"
-        ],
-        "remove": [
-          ".cdx_mkt_brand"
-        ],
-        "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "id": "en-us-microsoft-copilot-for-individuals-termsofuse",
+        "fetch": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+        "select": "main",
+        "remove": ".animationtoggle",
+        "mimeType": "text/html",
+        "snapshotId": "e448ea82bc6297b44f1d76ece75732ec9c854a3e"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.bing.com/new/termsofuse?setlang=en'"
     ]
   }
 }
