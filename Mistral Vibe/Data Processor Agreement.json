@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-01T19:07:03.072Z",
+    "serviceName": "Mistral Vibe",
+    "sourceDocuments": [
+      {
+        "id": "terms-data-processing-addendum",
+        "fetch": "https://legal.mistral.ai/terms/data-processing-addendum/",
+        "select": [
+          "header h1",
+          "header p",
+          "[data-terms-content]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "9da3d55ae3d9f50ea56d8a4977e083afa5d97730"
+      },
+      {
+        "id": "subprocessors",
+        "fetch": "https://trust.mistral.ai/subprocessors",
+        "select": [
+          "table"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "240d5f8b2f0ee60d349f7023b82639e9613fd623"
+      }
+    ]
+  }
+}
