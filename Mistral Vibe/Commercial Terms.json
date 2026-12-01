@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-01T19:06:58.957Z",
+    "serviceName": "Mistral Vibe",
+    "sourceDocuments": [
+      {
+        "id": "terms-commercial-terms-of-service",
+        "fetch": "https://legal.mistral.ai/terms/commercial-terms-of-service/",
+        "select": [
+          "header h1",
+          "header p",
+          "[data-terms-content]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "960f0678de597b8b60bc8bb0375864fbe4d086a4"
+      },
+      {
+        "id": "terms-additional-terms",
+        "fetch": "https://legal.mistral.ai/terms/additional-terms/",
+        "select": [
+          "header h1",
+          "header p",
+          "[data-terms-content]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5f100960dd67d8c932cbd96bc2fcf9a8e431958a"
+      }
+    ]
+  }
+}
