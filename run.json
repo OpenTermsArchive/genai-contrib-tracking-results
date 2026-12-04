@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-28304d8b-8427-4a5d-bddd-d3720873074b",
+  "runId": "ota-run-95e66f71-4a9b-43ce-9a78-d323b8872ad4",
   "collectionId": "genai-contrib",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-03T19:00:02.006Z",
-    "endDate": "2026-12-03T19:09:41.935Z",
+    "startDate": "2026-12-04T07:00:01.928Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "38cf070a20c442264148de3139844adccc34d4ed",
@@ -14,11 +14,11 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 102,
-    "failed": 40
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 142,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
