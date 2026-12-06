@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-01T19:07:46.543Z",
+    "date": "2026-12-06T19:09:31.492Z",
     "serviceName": "Qwen Chat",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "[class^=\"document--\"]"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "8d4cba17f20424e513c17292339ba8b7f95855c0"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://chat.qwen.ai/legal-agreement/privacy-policy'"
     ]
   }
 }
