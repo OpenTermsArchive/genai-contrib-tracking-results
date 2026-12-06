@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-01T19:07:43.933Z",
+    "date": "2026-12-06T19:09:30.822Z",
     "serviceName": "Qwen Chat",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "[class^=\"document--\"]"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "babfdb578df86ece86f22eb9f45dd4ec901a8096"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://chat.qwen.ai/legal-agreement/terms-of-service'"
     ]
   }
 }
