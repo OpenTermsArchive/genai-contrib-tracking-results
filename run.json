@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-2ae3f035-f596-4f39-9c78-5c1114566e69",
+  "runId": "ota-run-9fb20f83-9cf1-40c0-82b6-ac77b5b45871",
   "collectionId": "genai-contrib",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-06T19:00:01.994Z",
-    "endDate": "2026-12-06T19:09:31.583Z",
+    "startDate": "2026-12-07T07:00:01.760Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "38cf070a20c442264148de3139844adccc34d4ed",
@@ -14,28 +14,15 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 100,
-    "failed": 42
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 142,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Civitai",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Qwen Chat",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Qwen Chat",
-        "termsType": "Privacy Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
