@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-08T19:00:01.961Z",
-    "endDate": null,
+    "endDate": "2026-12-08T19:09:42.736Z",
     "engineVersion": "17.0.1",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "38cf070a20c442264148de3139844adccc34d4ed",
@@ -14,16 +14,30 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 102,
+    "failed": 40
   },
   "coverage": {
-    "processed": 0,
+    "processed": 142,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
+    "newFailures": [
+      {
+        "serviceId": "Murf",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Murf",
+        "termsType": "Privacy Policy"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Civitai",
+        "termsType": "Terms of Service"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
