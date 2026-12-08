@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T19:07:47.327Z",
+    "date": "2026-12-08T19:07:00.823Z",
     "serviceName": "Murf",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
         ],
         "remove": ".blog_toc-wrapper",
         "mimeType": "text/html",
-        "snapshotId": "f0414e74c60df50f48de00e267395776df771dd4"
+        "snapshotId": "547f4776b673fc62d56f6df277750e82144284a3"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".main-wrapper\"]\" has no match in the web page at 'https://murf.ai/resources/terms_of_service/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
