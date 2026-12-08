@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T19:07:48.553Z",
+    "date": "2026-12-08T19:07:01.598Z",
     "serviceName": "Murf",
     "sourceDocuments": [
       {
@@ -12,7 +12,7 @@
         ],
         "remove": ".blog_toc-wrapper",
         "mimeType": "text/html",
-        "snapshotId": "10d939fa53ad0bc981a7a406aa62447a9fa2b662"
+        "snapshotId": "212e16cbd043733614c937ff34beb6c2bb269516"
       },
       {
         "id": "resources-gdpr_policy",
@@ -22,8 +22,12 @@
         ],
         "remove": ".blog_toc-wrapper",
         "mimeType": "text/html",
-        "snapshotId": "406ddf8b51de18dc17553fc245f033a14bf6e4a1"
+        "snapshotId": "a78fa4403d96b4b4fabcb64ddcfa64fac207b0b5"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".main-wrapper\"]\" has no match in the web page at 'https://murf.ai/resources/privacy_policy/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
+      "[extraction] Extract failed: The provided selector \"[\".main-wrapper\"]\" has no match in the web page at 'https://murf.ai/resources/gdpr_policy/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
