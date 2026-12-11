@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-10T19:04:02.660Z",
+    "date": "2026-12-11T07:04:12.642Z",
     "serviceName": "Grok",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
         "remove": [
           "[href=\"/legal\"]:first-child"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "02d53885fe4fa550df67aad171c8b82e577f3ed5"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 525 when trying to fetch 'https://x.ai/legal/acceptable-use-policy'"
+      "[extraction] Extract failed: The provided selector \"[\"body > header + section\"]\" has no match in the web page at 'https://x.ai/legal/acceptable-use-policy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
