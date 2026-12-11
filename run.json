@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-e4a42ad9-9055-4ac6-aa66-a7545d45bfad",
+  "runId": "ota-run-bf6e0baf-7341-443d-a70f-82d11c05ab2d",
   "collectionId": "genai-contrib",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-10T19:00:01.952Z",
-    "endDate": "2026-12-10T19:09:35.412Z",
+    "startDate": "2026-12-11T07:00:01.962Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "38cf070a20c442264148de3139844adccc34d4ed",
@@ -14,22 +14,17 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 100,
-    "failed": 42
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 142,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Grok",
-        "termsType": "Acceptable Use Policy"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
