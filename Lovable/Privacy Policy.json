@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T19:07:32.205Z",
+    "date": "2026-12-11T19:07:16.299Z",
     "serviceName": "Lovable",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8c13d3fe631e9e536de7fbb12b8b7f5a37fea5f9"
+        "snapshotId": "f09fb2e89cf0bfef67a3e667557875198e5af7f8"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".container\"]\" has no match in the web page at 'https://lovable.dev/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
