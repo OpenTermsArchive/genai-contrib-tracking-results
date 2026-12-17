@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-11-12T07:01:11.184Z",
+    "date": "2026-12-17T07:01:09.974Z",
     "serviceName": "ChatGPT",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4bc297b8e55b7fc67340f4f1c9bc98cb3f524fc7"
+        "snapshotId": "9641b550b4140a6eb8aa65d8b42ef614ceffc5bb"
       },
       {
         "id": "policies-using-chatgpt-agent-in-line-with-our-policies",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b023155e5a0d80c95953cecdc1f6ba10e4264772"
+        "snapshotId": "2f1834ec519ccd5b1993eb71af0f041eef3be9f9"
       },
       {
         "id": "policies-creating-images-and-videos-in-line-with-our-policies",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "545d0b0c4a9bb76ed2220249f30026967a29f586"
+        "snapshotId": "4e726d7c812cabed13ea21251adece8e1f65f959"
       },
       {
         "id": "policies-sharing-publication-policy",
@@ -58,11 +58,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b02dcc9723f2d7090092c14a4528da9a9e3bb4d6"
+        "snapshotId": "809e1888b14033eb8b58be68f6aa94e1a49b2d8b"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"main\"]\" has no match in the web page at 'https://openai.com/policies/creating-images-and-videos-in-line-with-our-policies/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
