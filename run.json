@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-1412186f-76f7-4c3b-8f7e-a9df63298fd9",
+  "runId": "ota-run-1a5d7321-f64d-4a74-9601-7256da7b5bbe",
   "collectionId": "genai-contrib",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-18T19:00:01.832Z",
-    "endDate": "2026-12-18T19:10:14.205Z",
+    "startDate": "2026-12-19T07:00:02.317Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "38cf070a20c442264148de3139844adccc34d4ed",
@@ -14,25 +14,16 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 101,
-    "failed": 41
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 142,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Civitai",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Civitai",
-        "termsType": "Privacy Policy"
-      }
-    ],
+    "recoveries": [],
     "reasonChanges": []
   },
   "transientErrors": 0
