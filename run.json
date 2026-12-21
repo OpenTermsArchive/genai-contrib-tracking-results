@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-21T19:00:01.858Z",
-    "endDate": null,
+    "endDate": "2026-12-21T19:10:08.081Z",
     "engineVersion": "17.1.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "f7c868b3d7fbe14664334c2087fa92ee71a6d460",
@@ -14,16 +14,21 @@
     "terms": 142
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 100,
+    "failed": 42
   },
   "coverage": {
-    "processed": 0,
+    "processed": 142,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
+    "recoveries": [
+      {
+        "serviceId": "Civitai",
+        "termsType": "Privacy Policy"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
