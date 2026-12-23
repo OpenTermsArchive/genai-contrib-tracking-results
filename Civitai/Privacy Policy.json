@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-22T19:09:50.192Z",
+    "date": "2026-12-23T07:01:54.402Z",
     "serviceName": "Civitai",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "57c0d9239077b57f490a5c94144e63a47ddeefa9"
+        "snapshotId": "2e03c8cb36d4ec31662ef1e40023ce3178465fdd"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://civitai.com/content/privacy'"
-      ]
-    }
+    ]
   }
 }
