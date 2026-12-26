@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-26T07:09:54.593Z",
+    "date": "2026-12-26T19:01:50.956Z",
     "serviceName": "Civitai",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e43e3668e35e7db4af414a6d7c4b52bcd0251008"
+        "snapshotId": "b7c6eea66ec56b7bc3288b51c6bdda4c67dc9081"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://civitai.com/content/tos'"
-      ]
-    }
+    ]
   }
 }
